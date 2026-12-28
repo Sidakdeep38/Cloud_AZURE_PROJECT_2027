@@ -1,0 +1,12 @@
+streamlit
+openai
+pillow
+azure-ai-vision-imageanalysis
+python-dotenv
+langchain-core
+langchain-openai
+langgraph
+azure-storage-blob 
+mssql-python
+fastapi
+uvicorn
